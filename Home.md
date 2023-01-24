@@ -5,7 +5,7 @@ Encriptador de texto desarrollado con JavaScript, HTML y CSS para el challenge d
 
 El desafío consiste en construir una pagina que encripte y desencripte texto que será ingresado por el usuario y presentarlo en su forma encriptada o desencriptada, el objetivo de este desafío es poner a prueba los conocimientos adquiridos durante el curso "Principiante en programación"
 
-# ![Pagina Encriptado Desafío #1](https://www.flickr.com/photos/197524945@N04/52647689835/in/dateposted-public/)
+![PageEncriptadoDesafío#1](https://user-images.githubusercontent.com/114364992/214441370-e7e0514a-527d-45ec-b266-a7f42aba0e85.png)
 
 ## 🔑 Llaves de encriptacion
 Las llaves de encriptacion solicitadas son las siguientes:
